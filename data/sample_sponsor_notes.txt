@@ -1,0 +1,42 @@
+Sponsor intake notes - messy transcript
+
+Client: North Star Bikes, a regional bike retailer with 18 stores and an ecommerce site.
+Meeting date: 2026-06-20
+Participants: client sponsor Maya Patel, operations lead Jordan Kim, marketing analyst Priya Shah, MSBA student team.
+
+Maya opened by saying leadership is worried that online traffic is up but conversion is flat. They also think some stores are overstocked while others run out of high-demand accessories. She said, "We don't need a perfect forecast, we need to know where we are losing sales and what levers we can actually pull."
+
+Jordan said the current weekly store report is mostly sales dollars, units sold, and inventory on hand. It does not connect web behavior, promo activity, and store stockouts. Store managers complain that they get reports too late to act. He also mentioned that the same SKU can have different naming conventions across POS and ecommerce exports.
+
+Priya said marketing runs email campaigns and paid search promos, but campaign data is in a separate platform. She can export spend, impressions, clicks, and campaign IDs. She is not sure whether campaign IDs map cleanly to ecommerce orders. She said the team should not promise incrementality or causal lift unless there is a clean experiment.
+
+Potential business questions mentioned:
+- Which categories have high demand but repeated stockouts?
+- Are promotions driving traffic that fails to convert because inventory is unavailable?
+- Which stores or regions need inventory rebalancing?
+- Can the team create a dashboard that flags "lost sales risk" weekly?
+
+Data mentioned:
+- POS transactions by store, date, SKU, units, gross sales, discount amount.
+- Inventory snapshots by store, SKU, date, on-hand units, reorder point.
+- Ecommerce sessions, product views, cart adds, purchases, source channel, campaign ID.
+- Marketing campaign export with spend, impressions, clicks, dates, campaign ID.
+- Product master with category, subcategory, SKU, product name, brand.
+
+Open issues:
+- The client has not confirmed whether stockout events are explicitly logged.
+- They do not know if ecommerce product IDs map one-to-one to POS SKU.
+- The team needs data dictionary examples before committing to model scope.
+- Maya wants an executive-ready dashboard, but Jordan wants store-level operational detail.
+
+Scope comments:
+Maya said the first version should focus on two categories: accessories and parts. Bikes can be excluded because seasonality and financing make them different. The project should cover the last 18 months if data is available.
+
+Success was described informally as: "If managers can see where demand is high and inventory is blocking sales, and if we can reduce missed sales in the pilot stores, that is a win."
+
+Next steps discussed:
+- Maya will introduce the student team to the data engineering contact.
+- Jordan will send sample POS and inventory exports.
+- Priya will send a campaign export and explain marketing fields.
+- Student team will send a project charter draft and data request list by Friday.
+- Next meeting should confirm scope, KPI definitions, data availability, and dashboard audience.

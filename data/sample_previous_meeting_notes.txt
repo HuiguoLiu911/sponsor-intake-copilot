@@ -1,0 +1,19 @@
+Previous sponsor meeting notes - historical context
+
+Client: North Star Bikes
+Date: 2026-06-12
+Attendees: VP of Merchandising, ecommerce analytics manager, store operations lead, MSBA project team.
+
+The sponsor originally framed the project as a broad demand forecasting question. They wanted to know whether a model could predict weekly unit demand for top SKUs before seasonal promotions. The ecommerce analytics manager mentioned that the team has online session data, cart activity, promotion calendars, and POS transactions, but the operations lead said the most urgent pain point might be inventory mismatch rather than forecasting accuracy.
+
+The first idea was to build a forecasting dashboard for the fall campaign. The sponsor also asked whether the team could explain why some stores run out of popular accessories while nearby stores carry excess inventory. No decision was made on whether the project should prioritize forecast modeling, stockout measurement, or inventory transfer recommendations.
+
+Historical assumptions:
+- SKU-level data exists, but availability and quality still need validation.
+- Promotion calendars may be maintained separately by ecommerce and merchandising.
+- Store-level inventory snapshots may not align cleanly with POS timestamps.
+
+Open items carried forward:
+- Confirm the main business question.
+- Identify which data source is the system of record for inventory.
+- Decide whether ecommerce-only metrics are in scope or whether store operations should be included.
